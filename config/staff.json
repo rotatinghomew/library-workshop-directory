@@ -1,0 +1,9 @@
+{
+  "sync": ["gateway:scim"],
+  "librarians": ["venue:bao"],
+  "street": ["street:chen"],
+  "orgAdmins": {
+    "orchid": ["admin"],
+    "pines": ["admin"]
+  }
+}
