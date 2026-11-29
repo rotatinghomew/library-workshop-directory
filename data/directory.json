@@ -1,0 +1,90 @@
+{
+  "initial": {
+    "orchid": {
+      "users": [
+        "mei",
+        "wen"
+      ],
+      "groups": {
+        "root": [
+          "Group:team",
+          "Group:direct"
+        ],
+        "team": [
+          "User:mei"
+        ],
+        "direct": [
+          "User:mei"
+        ],
+        "other": [
+          "User:wen"
+        ]
+      }
+    },
+    "pines": {
+      "users": [
+        "mei"
+      ],
+      "groups": {
+        "root": [
+          "Group:team"
+        ],
+        "team": [
+          "User:mei"
+        ]
+      }
+    }
+  },
+  "updates": [
+    {
+      "org": "orchid",
+      "seq": 10,
+      "revision": "orchid-7",
+      "part": 1,
+      "total": 3,
+      "group": "root",
+      "op": "remove",
+      "member": "Group:team"
+    },
+    {
+      "org": "pines",
+      "seq": 90,
+      "revision": "pines-2",
+      "part": 1,
+      "total": 1,
+      "group": "root",
+      "op": "remove",
+      "member": "Group:team"
+    },
+    {
+      "org": "orchid",
+      "seq": 12,
+      "revision": "orchid-7",
+      "part": 3,
+      "total": 3,
+      "group": "next",
+      "op": "add",
+      "member": "User:mei"
+    },
+    {
+      "org": "orchid",
+      "seq": 11,
+      "revision": "orchid-7",
+      "part": 2,
+      "total": 3,
+      "group": "root",
+      "op": "add",
+      "member": "Group:next"
+    },
+    {
+      "org": "orchid",
+      "seq": 13,
+      "revision": "orchid-8",
+      "part": 1,
+      "total": 1,
+      "group": "next",
+      "op": "add",
+      "member": "Group:root"
+    }
+  ]
+}

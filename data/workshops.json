@@ -1,0 +1,71 @@
+{
+  "session": "science-11",
+  "experiments": [
+    "lamp",
+    "magnet",
+    "mirror"
+  ],
+  "recognized": [
+    {
+      "org": "orchid",
+      "root": "root",
+      "experiments": [
+        "lamp",
+        "magnet"
+      ]
+    },
+    {
+      "org": "orchid",
+      "root": "other",
+      "experiments": [
+        "mirror"
+      ]
+    },
+    {
+      "org": "pines",
+      "root": "root",
+      "experiments": [
+        "mirror",
+        "magnet"
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "org": "orchid",
+      "user": "mei",
+      "experiments": [
+        "lamp",
+        "magnet",
+        "mirror"
+      ],
+      "seq": 20
+    },
+    {
+      "org": "pines",
+      "user": "mei",
+      "experiments": [
+        "mirror",
+        "magnet"
+      ],
+      "seq": 21
+    },
+    {
+      "org": "orchid",
+      "user": "mei",
+      "experiments": [
+        "lamp"
+      ],
+      "seq": 22
+    }
+  ],
+  "run": [
+    {
+      "experiment": "mirror",
+      "org": "pines",
+      "user": "mei",
+      "operation": "start",
+      "ref": "lesson-2-r1"
+    }
+  ]
+}
